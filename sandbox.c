@@ -6,6 +6,7 @@ int main(int argc, char** argv) {
 	char first_name[255], last_name[255];
 	printf("Enter your first name: ");
 	fgets(name, 255, stdin);
+	printf("length = %d\n", strlen(name)); // debug line
 	name[strlen(name) - 1] = '\0'; // remove the newline at the end
 
 	printf("Now enter your last name: ");
