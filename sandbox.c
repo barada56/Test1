@@ -1,13 +1,11 @@
 #include <stdio.h>
-#include <string.h>
+
+#include "askname.h"
 
 
 int main(int argc, char** argv) {
 	char first_name[255], last_name[255];
-	printf("Enter your first name: ");
-
-	printf("Now enter your last name: ");
-	gets(last_name); // idk abt sum buffer overflow im not einstein what're u talking abt
+	askname[first_name, last_name);
 
 	printf("Hello, %s %s! Have a good day!\n", first_name, last_name);
 	return 0;

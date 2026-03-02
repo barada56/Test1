@@ -1,0 +1,1 @@
+void askname(char *first_name, char *last_name);
